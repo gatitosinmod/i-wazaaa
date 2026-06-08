@@ -1,0 +1,21 @@
+# WhatsApp Auto Downloader - Dependencias
+# =========================================
+
+# Selenium para automatizacion del navegador
+selenium>=4.15.0
+
+# yt-dlp para descarga de videos
+yt-dlp>=2023.11.16
+
+# WebDriver Manager (opcional, para gestion automatica de drivers)
+webdriver-manager>=4.0.1
+
+# Notificaciones del sistema (opcional)
+plyer>=2.1.0
+
+# Para Windows - manipulacion del registro
+# pywin32>=306  # Descomentar si se necesita en Windows
+
+# Utilidades adicionales
+requests>=2.31.0
+python-dateutil>=2.8.2
